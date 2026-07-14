@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.egg-info/
+dist/
+build/
+output/
+*.json
+*.csv
+*.md
+*.docx
+*.pdf
+!README.md
+.git/
